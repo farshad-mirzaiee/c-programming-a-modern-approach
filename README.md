@@ -46,7 +46,7 @@ This repository is updated as I complete each chapter.
 - [x] Chapter 2 – C Fundamentals
 - [x] Chapter 3 – Formatted Input and Output
 - [x] Chapter 4 - Expressions
-- [ ] Chapter 5
+- [ ] Chapter 5 - Selection Statements
 - [ ] Chapter 6
 - [ ] Chapter 7
 - [ ] Chapter 8
