@@ -9,5 +9,10 @@
 
 int main(void)
 {
-    
+    int num, octal;
+
+    printf("Enter a number between 0 and 32767: ");
+    scanf("%d", &num);
+
+    return 0;
 }
