@@ -26,7 +26,10 @@ int main(void)
         comission = 155.00f + 0.0011f * value;
     else
        comission = 255.00f + 0.009 * value;
-
+    
+    if (comission < 39.00f)
+        comission = 39.00f;
+        
     printf("Comission: %.2f\n", comission);
     return 0;
 }
