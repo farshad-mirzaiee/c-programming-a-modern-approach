@@ -14,11 +14,6 @@ c-programming-a-modern-approach/
 ├── chapter-2/
 │   ├── Exercises/
 │   └── Projects/
-<<<<<<< HEAD
-└── chapter-3/
-    ├── Exercises/
-    └── Projects/
-=======
 ├── chapter-3/
 │   ├── Exercises/
 │   └── Projects/
@@ -29,7 +24,6 @@ c-programming-a-modern-approach/
 │   ├── Exercises/
 │   └── Projects/
 └── ...
->>>>>>> 88bb116 (Modified and updated the repository structure.)
 ```
 
 Each chapter contains my solutions to the exercises and programming projects from the corresponding chapter of the book.
