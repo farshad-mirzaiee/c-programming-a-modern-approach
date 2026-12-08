@@ -14,9 +14,22 @@ c-programming-a-modern-approach/
 ├── chapter-2/
 │   ├── Exercises/
 │   └── Projects/
+<<<<<<< HEAD
 └── chapter-3/
     ├── Exercises/
     └── Projects/
+=======
+├── chapter-3/
+│   ├── Exercises/
+│   └── Projects/
+├── chapter-4/
+│   ├── Exercises/
+│   └── Projects/
+└── chapter-5/
+│   ├── Exercises/
+│   └── Projects/
+└── ...
+>>>>>>> 88bb116 (Modified and updated the repository structure.)
 ```
 
 Each chapter contains my solutions to the exercises and programming projects from the corresponding chapter of the book.
@@ -47,7 +60,7 @@ Run it:
 
 This repository is updated as I complete each chapter.
 
-- [x] Chapter 2 – C Fundamentals
+- [x] Chapter 2 – C Fundamentals 
 - [x] Chapter 3 – Formatted Input and Output
 - [x] Chapter 4 - Expressions
 - [ ] Chapter 5 - Selection Statements
