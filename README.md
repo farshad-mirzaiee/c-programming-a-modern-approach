@@ -54,10 +54,10 @@ Run it:
 
 This repository is updated as I complete each chapter.
 
-- [x] Chapter 2 – C Fundamentals 
-- [x] Chapter 3 – Formatted Input and Output
-- [x] Chapter 4 - Expressions
-- [ ] Chapter 5 - Selection Statements
+- [x] [Chapter 2 – C Fundamentals](chapter2/) 
+- [x] [Chapter 3 – Formatted Input and Output](chapter3/)
+- [x] [Chapter 4 - Expressions](chapter4/)
+- [ ] [Chapter 5 - Selection Statements](chapter5/)
 - [ ] Chapter 6
 - [ ] Chapter 7
 - [ ] Chapter 8
