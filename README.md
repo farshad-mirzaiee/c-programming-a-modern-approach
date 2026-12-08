@@ -12,7 +12,11 @@ I created this repository to document my progress as I work through the book fro
 c-programming-a-modern-approach/
 ├── README.md
 ├── chapter-2/
+│   ├── Exercises/
+│   └── Projects/
 └── chapter-3/
+    ├── Exercises/
+    └── Projects/
 ```
 
 Each chapter contains my solutions to the exercises and programming projects from the corresponding chapter of the book.
