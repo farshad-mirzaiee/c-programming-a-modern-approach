@@ -62,6 +62,8 @@ int main(void)
 */
 
 /*
+(c)
+
 int main(void)
 {
     int i, j, k;
@@ -82,6 +84,34 @@ int main(void)
     ((i && j) || k)
     ((5 && 0) || -5)
     (0 || -5)
+    1
+
+*/
+/*
+
+(d)
+
+int main(void)
+{
+    int i, j, k;
+
+    i = 1;
+    j = 2;
+    k = 3;
+
+    printf("%d\n", i < j || k);
+    return 0;
+}
+
+*
+*  '<' binds tighter than '||', so (1 < 2) is 1; 1 || k is 1 (k is never even checked), so it prints 1 
+*
+    i = 1; j = 2; k = 3;
+    printf("%d", i < j || k);
+    
+    ((i < j) || k)
+    ((1 < 3) || 3)
+    (1 || 3)
     1
 
 */
