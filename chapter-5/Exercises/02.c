@@ -8,6 +8,8 @@
 #include <stdio.h>
 
 /*
+(a)
+
 int main(void)
 {
     int i, j, k;
@@ -19,7 +21,7 @@ int main(void)
     return 0;
 }
 
-(a) i = 10; j = 5; // explanation:  '!' has higher precedence than '<', so this is (!i) < j: !10 is 0, and 0 < 5 is 1(true) 
+    i = 10; j = 5; // explanation:  '!' has higher precedence than '<', so this is (!i) < j: !10 is 0, and 0 < 5 is 1(true) 
     printf("%d", !i < j);
 
     ((!i) < j)
@@ -28,7 +30,29 @@ int main(void)
     1
 */
 
+/*
+
+(b)
+
 int main(void)
 {
-    
+    int i, j, k;
+
+    i = 2;
+    j = 1;
+
+    printf("%d\n", !!i + !j); 
+    return 0;
 }
+
+    i = 2; j = 1; //Explanation: !!i normalizes 2 to 1, !j is 0 (j is nonzero), and 1 + 0 prints 1 
+    printf("%d", !!i + !j);
+
+    ((!(!i)) + (!j))
+    ((!(!2)) + (!1))
+    ((!(!2)) + 0)
+    ((!0) + 0)
+    (1 + 0)
+    1
+
+*/
