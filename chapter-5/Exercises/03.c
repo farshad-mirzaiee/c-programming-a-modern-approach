@@ -6,9 +6,9 @@
  */
 
 #include <stdio.h>
-/*
 
-(a)
+
+//(a)
 
 int main(void)
 {
@@ -22,8 +22,8 @@ int main(void)
     printf("%d %d %d\n", i, j, k);
     return 0;
 }
-*
-*
+/*
+* i < j is 1, so || short-circuits: ++j < k is never evaluated and j stays 4. Prints "1" then "3 4 5" 
 *
     i = 3; j = 4; k = 5;
     printf("%d ", i < j || ++j < k);
@@ -38,8 +38,8 @@ int main(void)
     1 || 0
     1
 */
-/* 
-(b)
+ 
+//(b)
 
 int main(void)
 {
@@ -54,8 +54,8 @@ int main(void)
 
     return 0;
 }
-*
-*
+/*
+* i - 7 is 0, so && short-circuits: j++ < k is never evaluated and j stays 8. Prints "0" then "7 8 9"
 *
 
     i = 7; j = 8; k = 9;
@@ -73,9 +73,8 @@ int main(void)
     0 && 1
     0
 */
-/*
 
-(c)
+//(c)
 
 int main(void)
 {
@@ -89,8 +88,8 @@ int main(void)
     printf("%d %d %d\n", i, j, k);
     return 0;
 }
-*
-*
+/*
+* (i = j) assigns 8 to i and is true (nonzero), so || short-circuits: (j = k) never runs. Prints "1" then "8 8 9"
 *
 
     i = 7; j = 8; k = 9;
@@ -100,5 +99,39 @@ int main(void)
     (i = j) || (j - k)
     8 || (8 - 9)
     8 || -1
+    1
+*/
+
+
+//(d)
+
+int main(void)
+{
+    int i, j, k;
+
+    i = 1;
+    j = 1;
+    k = 1;
+
+    printf("%d\n", ++i || (++j && ++k));
+    printf("%d %d %d\n", i, j, k);
+
+    return 0;
+}
+/*
+* ++i makes i 2 (true), so || short-circuits: (++j && ++k) is never evaluated. Prints "1" then "2 1 1"
+*
+    i = 1; j = 1; k = 1;
+    printf("%d ", ++i || ++j && ++k);
+    printf("%d %d %d", i, j, k);
+
+    (++i) || (++j) && (++k)
+    (++i) || ((++j) && (++k))
+    ((++i) || ((++j) && (++k)))
+
+    ((++i) || ((++j) && (k = 1 + 1)))
+    ((++i) || ((j = 1 + 1) && 2))
+    ((i = i + 1) || (2 && 2))
+    (2 || 1)
     1
 */
