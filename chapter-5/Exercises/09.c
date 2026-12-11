@@ -38,5 +38,5 @@ int main(void)
 
     return 0;
 }
-
-// Yes, the above if statements are equal, the second one just evaluates the score in reverse. 
+/* Both cascades print the same grade for every score: they split the number line into the
+ * same five ranges (F <60, D 60-69, C 70-79, B 80-89, A >=90), one from the top and one from the bottom */
