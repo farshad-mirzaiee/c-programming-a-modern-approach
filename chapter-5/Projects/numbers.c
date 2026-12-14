@@ -14,21 +14,24 @@ int main(void)
     printf("Enter a number: ");
     scanf("%d", &num);
 
-    if (num >= 0 && num <= 9)
+    if (num >= -9 && num <= 9)
     {
-        printf("The number has 1 digits.");
-    } else if (num >= 9 && num <= 99)
+        printf("The number has 1 digits.\n");
+    } else if ((num >= 9 && num <= 99) || (num <= -10 && num >= -99))
     {
-        printf("The number has 2 digits.");
-    } else if (num >= 100 && num <= 999)
+        printf("The number has 2 digits.\n");
+    } else if ((num >= 100 && num <= 999) || (num <= -100 && num >= -999))
     {
-        printf("The number has 3 digits.");
-    } else if (num >= 1000 && num <= 9999)
+        printf("The number has 3 digits.\n");
+    } else if ((num >= 1000 && num <= 9999) || (num <= -1000 && num >= -9999))
     {
-        printf("The number has 4 digits.");
-    } else if (num >= 10000 && num <= 99999)
+        printf("The number has 4 digits.\n");
+    } else if ((num >= 10000 && num <= 32767) || (num <= -10000 && num >= -32767))
     {
-        printf("The number has 5 digits.")
+        printf("The number has 5 digits.\n");
+    } else
+    {
+        printf("The number overflows the 16 bit int limit.\n");
     }
 
     return 0;
