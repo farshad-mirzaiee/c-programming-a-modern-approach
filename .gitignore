@@ -4,9 +4,6 @@
 # VS Code
 .vscode/
 
-# macOS
-.DS_Store
-
 # Ignore everything by default
 *
 
