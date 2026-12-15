@@ -4,6 +4,21 @@
 # VS Code
 .vscode/
 
-# Node.js
-node_modules/
+# macOS
+.DS_Store
 
+# Ignore everything by default
+*
+
+# ...but keep directories (so Git can look inside them)
+!*/
+
+# ...and keep source code and project files
+!*.c
+!*.h
+!*.md
+!Makefile
+!.gitignore
+
+# Never keep macOS debug folders
+*.dSYM/
