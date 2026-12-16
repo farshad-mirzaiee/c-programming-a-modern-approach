@@ -17,4 +17,17 @@ Departure time          Arrival time
  7:00 p.m.               9:20 p.m.
  9:45 p.m.               11:58 p.m.
 */
+
 #include <stdio.h>
+
+int main(void)
+{
+    int hour, minute, min_since_midnight;
+
+    printf("Enter 24-hour time: ");
+    scanf("%2d:%2d", &hour, &minute);
+
+    min_since_midnight = hour * 60 + minute;
+
+    printf("Minutes since midnight: %d", min_since_midnight);
+}
