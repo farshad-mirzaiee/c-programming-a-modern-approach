@@ -4,3 +4,7 @@
  * Chapter 5 Programming Projects - Project 7
  * By Farshad Mirziaee
  */
+
+#include <stdio.h>
+
+int main (void)
