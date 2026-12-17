@@ -16,10 +16,10 @@ int main(void)
     int month_1, day_1, year_1, month_2, day_2, year_2;
 
     printf("Enter first date (mm/dd/yy): ");
-    scanf("%d/%d/%d", &m1, &d1, &y1);
+    scanf("%d/%d/%d", &month_1, &day_1, &year_1);
 
     printf("Enter the second date (mm/dd/yy): ");
-    scanf("%d/%d/%d", &m2, &d2, &y2);
+    scanf("%d/%d/%d", &month_2, &day_2, &year_2);
 
     
     return 0;
