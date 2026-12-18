@@ -24,7 +24,12 @@ int main(void)
     if (year_1 != year_2) {
         comparison = year_1 < year_2 ? EARLIER : LATER;
     }
-
+    if (month_1 != month_2) {
+        comparison = month_1 < month_2 ? EARLIER : LATER;
+    } 
+    if (day_1 != day_2) {
+        comparison = day_1 < day_2 ? EARLIER : LATER;
+    }
     
     return 0;
 }
