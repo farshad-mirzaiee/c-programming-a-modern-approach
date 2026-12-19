@@ -9,10 +9,14 @@
 
 int main(void)
 {
-    int grade;
+    int grade, grade_tens;
     
     printf("Enter a numerical grade: ");
     scanf("%d", &grade);
 
+    if (grade < 0 || grade > 100) {
+        printf("Error the grade must be between 0 and 100");
+        return 0;
+    }
     return 0;
 }
