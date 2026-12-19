@@ -18,5 +18,19 @@ int main(void)
         printf("Error the grade must be between 0 and 100");
         return 0;
     }
+
+    grade_tens = grade / 10;
+
+    switch (grade_tens)
+    {
+    case 9: case 10:
+        printf("Letter grade: A");
+        break;
+    case 8:
+        printf("Letter grade: B");
+    
+    default:
+        break;
+    }
     return 0;
 }
