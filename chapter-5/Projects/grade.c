@@ -11,4 +11,8 @@ int main(void)
 {
     int grade;
     
+    printf("Enter a numerical grade: ");
+    scanf("%d", &grade);
+
+    return 0;
 }
