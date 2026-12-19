@@ -4,3 +4,11 @@
  * Chapter 5 Programming Projects - Project 10
  * By Farshad Mirzaiee
  */
+
+#include <stdio.h>
+
+int main(void)
+{
+    int grade;
+    
+}
