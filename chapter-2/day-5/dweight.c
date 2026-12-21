@@ -1,7 +1,8 @@
 /*
- * This program calculates the dimensional weight of a box
- * Written by Farshad Mirzaiee
- * C Programming language exercises
+ * Calculates the dimensional weight of a box
+ * K.N King's C Programming: A Modern Approach 
+ * Chapter 2 Exercises
+ * By Farshad Mirzaiee
  */
 
 #include <stdio.h>
