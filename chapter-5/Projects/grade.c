@@ -24,19 +24,19 @@ int main(void)
     switch (grade_tens)
     {
     case 9: case 10:
-        printf("Letter grade: A");
+        printf("Letter grade: A\n");
         break;
     case 8:
-        printf("Letter grade: B");
+        printf("Letter grade: B\n");
         break;
     case 7:
-        printf("Letter grade: C");
+        printf("Letter grade: C\n");
         break;
     case 6: 
-        printf("Letter grade: D");
+        printf("Letter grade: D\n");
         break;
     default:
-        printf("Letter grade: F");
+        printf("Letter grade: F\n");
         break;
     }
     return 0;
