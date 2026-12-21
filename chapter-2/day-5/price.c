@@ -1,6 +1,8 @@
 /*
- * Prompts the user for an amount and displays the total with tax added.
- * C programming language exercise. 
+ * Prompts the user for an amount and displays the total with tax added
+ * K.N King's C Programming: A Modern Approach
+ * Chapter 2 Programming Projects - Project 4
+ * By Farshad Mirzaiee
  */
 
 #include <stdio.h>
