@@ -1,7 +1,8 @@
 /* 
  * Converts a Farenheit temprature to Celcius. 
- * Written by Farshad Mirzaiee
- * C programming language exercise
+ * K.N King's C Prgoramming: A Modern Approach
+ * Chapter 2 Exercises
+ * By Farshad Mirzaiee
  */
 
  #include <stdio.h>
