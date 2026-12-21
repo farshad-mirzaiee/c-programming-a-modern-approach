@@ -1,6 +1,7 @@
 /*
  * Calculates the value of x for 3x^5 + 2x^4 - 5x^3 - x^2 + 7x - 6
- * C Program language exercises
+ * K.N King's C Programming: A Modern Approach
+ * Chapter 2 Exercises
  * By Farshad Mirzaiee
  */
 
