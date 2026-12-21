@@ -1,7 +1,8 @@
-/* Prints int and float values in various formats 
- * C Programming: A Modern Approach K.N King
- * Exercise code
- * 
+/* 
+ * Prints int and float values in various formats 
+ * K.N King's C Programming: A Modern Approach
+ * Chapter 2 Exercises
+ * By Farshad Mirzaiee
  */
 
 
