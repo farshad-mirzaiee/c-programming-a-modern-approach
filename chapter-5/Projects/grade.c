@@ -28,8 +28,15 @@ int main(void)
         break;
     case 8:
         printf("Letter grade: B");
-    
+        break;
+    case 7:
+        printf("Letter grade: C");
+        break;
+    case 6: 
+        printf("Letter grade: D");
+        break;
     default:
+        printf("Letter grade: F");
         break;
     }
     return 0;
