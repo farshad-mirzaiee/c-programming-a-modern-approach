@@ -1,7 +1,7 @@
 /*
  * Calculates the remaining balance on a loan after 1st, 2nd, 3rd payment. 
  * K.N King's C Programming: A Modern Approach. 
- * Program Projects.
+ * Chapter 2 Program Projects - Project 8
  * By Farshad Mirzaiee
  */
 
