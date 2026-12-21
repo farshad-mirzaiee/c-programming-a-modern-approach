@@ -1,7 +1,8 @@
 /*
- * The program calculates the volume of a sphere with Radius input from user. 
- * Written by Farshad Mirzaiee
- * C Programming language Exercise
+ * Prompts user for radius of a sphere, then calculates the volume.
+ * K.N King's C Programming: A Modern Approachd
+ * Chapter 2 Programming Projects - Project 2 & 3
+ * By Farshad Mirzaiee
  */
 
 #include <stdio.h>
