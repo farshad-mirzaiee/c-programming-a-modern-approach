@@ -1,7 +1,7 @@
 /*
  * Evaluates the polynomial using Horner's Rule.
- * K.N King's C Programing: A modern Approach.
- * Program project
+ * K.N King's C Programing: A Modern Approach.
+ * Chapter 2 Program Projects - Project 6
  * By Farshad Mirzaiee
  */
 
