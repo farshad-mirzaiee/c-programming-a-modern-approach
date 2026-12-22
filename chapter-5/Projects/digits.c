@@ -14,8 +14,8 @@ int main(void)
     printf("Enter a two-digit number: ");
     scanf("%d", &num);
 
-    if (num < 10 && num > 99) {
-        printf("Error: It is not a two-digit number.");
+    if (num < 10 || num > 99) {
+        printf("Error: It is not a two-digit number.\n");
         return 0;
     }
 
