@@ -22,8 +22,42 @@ int main(void)
     tens = num / 10;
     ones = num % 10;
 
-    printf("Tens: %d\n", tens);
-    printf("Ones: %d\n", ones);
+    printf("You entered the number ");
 
+    if (tens == 1) {
+        switch (ones)
+        {
+        case 0:
+            printf("ten\n");
+            break;
+        case 1:
+            printf("eleven.\n");
+            break;
+        case 2: 
+            printf("twelve.\n");
+            break;
+        case 3:
+            printf("thirteen.\n");
+            break;
+        case 4:
+            printf("fourteen.\n");
+            break;
+        case 5:
+            printf("fifteen.\n");
+            break;
+        case 6:
+            printf("sixteen.\n");
+            break;
+        case 7:
+            printf("seventeen.\n");
+            break;
+        case 8:
+            printf("eighteen.\n");
+            break;
+        case 9:
+            printf("nineteen.\n");
+            break;
+        }
+    } 
     return 0;
 }
