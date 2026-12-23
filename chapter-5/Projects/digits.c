@@ -24,68 +24,98 @@ int main(void)
 
     printf("You entered the number ");
 
+
     if (tens == 1) {
         switch (ones)
         {
         case 0:
-            printf("ten.\n");
+            printf("ten");
             break;
         case 1:
-            printf("eleven.\n");
+            printf("eleven");
             break;
-        case 2: 
-            printf("twelve.\n");
+        case 2:
+            printf("twelve");
             break;
         case 3:
-            printf("thirteen.\n");
+            printf("thirteen");
             break;
         case 4:
-            printf("fourteen.\n");
+            printf("fourteen");
             break;
         case 5:
-            printf("fifteen.\n");
+            printf("fifteen");
             break;
         case 6:
-            printf("sixteen.\n");
+            printf("sixteen");
             break;
         case 7:
-            printf("seventeen.\n");
+            printf("seventeen");
             break;
         case 8:
-            printf("eighteen.\n");
+            printf("eighteen");
             break;
         case 9:
-            printf("nineteen.\n");
+            printf("nineteen");
             break;
-        } 
+        }
     } else {
-            switch (tens)
-            {
+        switch (tens)
+        {
             case 2:
-                printf("twenty-");
+                printf("twenty");
                 break;
             case 3:
-                printf("thirty-");
+                printf("thirty");
                 break;
             case 4:
-                printf("fourty-");
+                printf("forty");
                 break;
             case 5:
-                printf("fifty-");
+                printf("fifty");
                 break;
             case 6:
-                printf("sixty-");
+                printf("sixty");
                 break;
             case 7:
-                printf("seventy-");
+                printf("seventy");
                 break;
             case 8:
-                printf("eighty-");
+                printf("eighty");
                 break;
             case 9:
-                printf("ninety-");
-                break;
-            }
+                printf("ninety");
         }
-       return 0;
+        switch (ones) {
+            case 1:
+                printf("-one");
+                break;
+            case 2:
+                printf("-two");
+                break;
+            case 3:
+                printf("-three");
+                break;
+            case 4:
+                printf("-four");
+                break;
+            case 5:
+                printf("-five");
+                break;
+            case 6:
+                printf("-six");
+                break;
+            case 7:
+                printf("-seven");
+                break;
+            case 8:
+                printf("-eight");
+                break;
+            case 9:
+                printf("-nine");
+                break;
+        }
+    } 
+    printf(".\n");
+    return 0;
 } 
