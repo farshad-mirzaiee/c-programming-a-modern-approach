@@ -28,7 +28,7 @@ int main(void)
         switch (ones)
         {
         case 0:
-            printf("ten\n");
+            printf("ten.\n");
             break;
         case 1:
             printf("eleven.\n");
@@ -57,7 +57,35 @@ int main(void)
         case 9:
             printf("nineteen.\n");
             break;
+        } 
+    } else {
+            switch (tens)
+            {
+            case 2:
+                printf("twenty-");
+                break;
+            case 3:
+                printf("thirty-");
+                break;
+            case 4:
+                printf("fourty-");
+                break;
+            case 5:
+                printf("fifty-");
+                break;
+            case 6:
+                printf("sixty-");
+                break;
+            case 7:
+                printf("seventy-");
+                break;
+            case 8:
+                printf("eighty-");
+                break;
+            case 9:
+                printf("ninety-");
+                break;
+            }
         }
-    } 
-    return 0;
-}
+       return 0;
+} 
