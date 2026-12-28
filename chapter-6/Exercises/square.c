@@ -11,7 +11,7 @@ int main(void)
 {
     int i, n;
 
-    printf("This program prints a table of squares.\n");
+   
     printf("Enter the number of entries in table: ");
     scanf("%d", &n);
 
