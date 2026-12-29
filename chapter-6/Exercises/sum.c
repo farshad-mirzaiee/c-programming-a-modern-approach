@@ -18,7 +18,9 @@ int main(void)
 
     while (n != 0) {
         sum += n;
-        scanf("%d", &n);
+        scanf("%d", &n); /* The first scanf reads the first value so the while condition has something to test.
+                          * The second scanf, at the end of each pass, reads the next value. Without it, n never changes
+                          * and the loop never ends. The terminating 0 is read but never added to sum */
     }
     printf("The sum is: %d\n", sum);
     return 0;
