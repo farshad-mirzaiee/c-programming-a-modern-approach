@@ -1,7 +1,7 @@
 /*
  * Prompts user for a number, and starts counting down from that number.
  * K.N Kings C Programming: A Modern Approach
- * Chapter 6 Exercises - Exercises while loop
+ * Chapter 6 Exercises - Exercise Program
  * By Farshad Mirzaiee
  */
 
