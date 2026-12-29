@@ -5,3 +5,23 @@
  * By Farshad Mirzaiee
  */
 
+#include <stdio.h>
+
+int main(void) 
+{
+    int digits, n;
+
+    digits = 0;
+
+    printf("Enter a non-negative integer: ");
+    scanf("%d", &n);
+
+    do {
+        n = n / 10;
+        digits++;
+    } while (n > 0);
+
+    printf("The integer has %d digit(s).\n", digits);
+    return 0;
+
+}
