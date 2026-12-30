@@ -5,3 +5,13 @@
  * By Farshad Mirzaiee
  */
 
+#include <stdio.h>
+
+int main(void)
+{
+    int i, n, odd, square;
+
+    printf("This program prints a table of squares.\n");
+    printf("Enter number of enteries in table: ");
+    scanf("%d", &n);
+}
