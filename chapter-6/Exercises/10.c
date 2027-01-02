@@ -5,3 +5,9 @@
  * By Farshad Mirzaiee
  */
 
+#include <stdio.h>
+
+int main(void)
+{
+    
+}
